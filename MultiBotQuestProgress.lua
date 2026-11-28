@@ -380,8 +380,17 @@ local function attachWatch()
     end
 end
 
+local function isGrouped()
+    return GetNumPartyMembers() > 0 or GetNumRaidMembers() > 0
+end
+
 local function selectQuest()
     if panelDismissed or not QuestLogFrame or not QuestLogFrame:IsVisible() then return end
+    if not isGrouped() then
+        selected = nil
+        if panel then panel:Hide() end
+        return
+    end
     local index = GetQuestLogSelection()
     local id, title = questAt(index)
     if not id then
@@ -430,7 +439,7 @@ frame:SetScript("OnEvent", function(_, event, prefix, message, channel, sender)
         if QuestLog_SetSelection then hooksecurefunc("QuestLog_SetSelection", selectQuest) end
     else
         local members = partyMembers()
-        local changed = event == "PLAYER_ENTERING_WORLD"
+        local changed = event == "PLAYER_ENTERING_WORLD" or (selected and not isGrouped())
         for name in pairs(party) do if not members[name] then changed = true end end
         for name in pairs(members) do if not party[name] then changed = true end end
         party = members

@@ -1,6 +1,6 @@
 ## Interface: 30300
 ## Title: MultiBot Quest Progress
 ## Notes: Shows party bot quest status and item progress on Questie and Blizzard quest lists.
-## Version: 0.3.8
+## Version: 0.3.9
 ## OptionalDeps: Questie-335, MultiBot
 MultiBotQuestProgress.lua
