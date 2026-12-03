@@ -1,6 +1,6 @@
 # MultiBot Quest Progress
 
-A WoW 3.3.5a (Interface 30300) addon that shows party bot quest status and collectible item progress using [MultiBot Bridge](https://github.com/Wishmaster117/mod-multibot-bridge).
+A WoW 3.3.5a (Interface 30300) addon that shows party bot quest status and collectible item progress using [MultiBot Bridge](https://github.com/Daxaar/mod-multibot-bridge).
 
 - Hover a tracked quest title in Questie or the Blizzard tracker to see responding party bots and their progress. Blizzard Quest Log rows also support hover.
 - Select a quest in the Blizzard Quest Log to open the scrollable party progress panel. Its **Close** button dismisses it until you reopen the log.
